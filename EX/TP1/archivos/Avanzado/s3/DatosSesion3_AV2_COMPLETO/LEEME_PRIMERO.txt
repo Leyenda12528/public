@@ -1,0 +1,36 @@
+EXCEL AVANZADO NIVEL 2 - SESIÓN 3 - MODELO DE DATOS + DAX
+UDB / CTIC - Ing. Joyce Posada - 28/11/2026
+============================================================
+
+ARCHIVOS DEL MODELO RELACIONAL:
+
+TABLA DE HECHOS:
+  1. Ventas.xlsx         - 300 ventas de 2025 y 2026 (la que crece)
+
+TABLAS DE DIMENSIONES (catálogos):
+  2. Clientes.xlsx       - 15 clientes
+  3. Productos.xlsx      - 15 productos (incluye Precio y Costo)
+  4. Vendedores.xlsx     - 6 vendedores
+  5. Calendario.xlsx     - 730 días (2025 + 2026) con año, mes, trimestre, día semana
+
+RELACIONES A CREAR (en la vista de diagrama de Power Pivot):
+
+  Ventas[Codigo_Cliente]   -->  Clientes[Codigo_Cliente]        (muchos a uno)
+  Ventas[Codigo_Producto]  -->  Productos[Codigo_Producto]      (muchos a uno)
+  Ventas[ID_Vendedor]      -->  Vendedores[ID_Vendedor]         (muchos a uno)
+  Ventas[Fecha]            -->  Calendario[Fecha]               (muchos a uno)
+
+MEDIDAS DAX QUE VAMOS A CREAR:
+  - Total Ventas           = SUMX(Ventas, Ventas[Cantidad] * RELATED(Productos[Precio_Venta]))
+  - Total Costo            = SUMX(Ventas, Ventas[Cantidad] * RELATED(Productos[Costo_Unitario]))
+  - Margen                 = [Total Ventas] - [Total Costo]
+  - Margen %               = DIVIDE([Margen], [Total Ventas])
+  - Clientes Unicos        = DISTINCTCOUNT(Ventas[Codigo_Cliente])
+
+============================================================
+INSTRUCCIONES:
+- Descomprimí la carpeta en C:\Excel_Avanzado\
+- Abrí Sesion3_AV2_ALUMNO.xlsx y seguí la Guia_Sesion3_AV2.pdf
+- IMPORTANTE: tu Excel debe tener Power Pivot habilitado
+  (Archivo → Opciones → Complementos → COM → Power Pivot)
+============================================================

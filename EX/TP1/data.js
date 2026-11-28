@@ -325,6 +325,32 @@ const dataCursos = [
           }
         ],
         "urls": []
+      },
+      {
+        "id": 3,
+        "titulo": "Modelo de Datos + DAX + Tablas Dinámicas Avanzadas",
+        "fecha": "28-11-2026",
+        "disponible": true,
+        "suspendida": false,
+        "motivo_suspension_img": "",
+        "presentacion": "archivos/Avanzado/s3/Sesion3_Avanzado2.pdf",
+        "guias": [
+          {
+            "nombre": "Indicaciones de guía 3",
+            "ruta": "archivos\\Avanzado\\s3\\Guia_Sesion3_AV2.pdf"
+          },
+          {
+            "nombre": "Archivos de pruebas",
+            "ruta": "archivos\\Avanzado\\s3\\DatosSesion3_AV2_COMPLETO.rar"
+          }
+        ],
+        "archivosExcel": [
+          {
+            "nombre": "Archivo Excel",
+            "ruta": "archivos/Avanzado/s3/Sesion3_AV2_ALUMNO.xlsx"
+          }
+        ],
+        "urls": []
       }
     ]
   }
