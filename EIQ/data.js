@@ -411,7 +411,7 @@ const dataClases = {
             "extras": [
               {
                 "nombre": "Guía Excel: Créditos y Amortización (Parte 2)",
-                "link": "archivos/nov/t4/s5/Guia_Excel_Creditos_Amortizacion_Parte2.pdf"
+                "link": "archivos/nov/t3/s5/Guia_Excel_Creditos_Amortizacion_Parte2.pdf"
               }
             ]
           }
