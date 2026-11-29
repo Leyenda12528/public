@@ -390,7 +390,28 @@ const dataClases = {
             "extras": [
               {
                 "nombre": "Guía Excel: Créditos y Amortización (Parte 2)",
-                "link": "archivos/nov/t4/s3/Guia_Excel_Creditos_Amortizacion_Parte2.pdf"
+                "link": "archivos/nov/t3/s4/Guia_Excel_Creditos_Amortizacion_Parte2.pdf"
+              }
+            ]
+          },
+          {
+            "sesion": 5,
+            "titulo": "Multi Diseño Ventas",
+            "fecha": "29-11-2026",
+            "disponible": true,
+            "suspendida": false,
+            "motivo_suspension_img": "",
+            "presentacion": "",
+            "guia": {
+              "nombre": "Guía Laboratorio Creativo",
+              "link": "archivos/nov/t3/s5/Taller3_Sesion4_Noviembre_LaboratorioCreativo_4Ejercicios.pdf"
+            },
+            "urls": [],
+            "imagenes": [],
+            "extras": [
+              {
+                "nombre": "Guía Excel: Créditos y Amortización (Parte 2)",
+                "link": "archivos/nov/t4/s5/Guia_Excel_Creditos_Amortizacion_Parte2.pdf"
               }
             ]
           }
@@ -473,14 +494,35 @@ const dataClases = {
             "presentacion": "",
             "guia": {
               "nombre": "Guía Códigos de QRs en Word",
-              "link": "archivos/nov/t4/s3/Guia_Taller4_S4_Codigos_QR_en_Word.pdf"
+              "link": "archivos/nov/t4/s4/Guia_Taller4_S4_Codigos_QR_en_Word.pdf"
             },
             "urls": [],
             "imagenes": [],
             "extras": [
               {
                 "nombre": "Guía Excel: Créditos y Amortización (Parte 2)",
-                "link": "archivos/nov/t4/s3/Guia_Excel_Creditos_Amortizacion_Parte2.pdf"
+                "link": "archivos/nov/t4/s4/Guia_Excel_Creditos_Amortizacion_Parte2.pdf"
+              }
+            ]
+          },
+          {
+            "sesion": 5,
+            "titulo": "Creación de códigos de QRs en Word",
+            "fecha": "29-11-2026",
+            "disponible": true,
+            "suspendida": false,
+            "motivo_suspension_img": "",
+            "presentacion": "",
+            "guia": {
+              "nombre": "Guía Códigos de QRs en Word",
+              "link": "archivos/nov/t4/s5/Guia_Taller4_S4_Codigos_QR_en_Word.pdf"
+            },
+            "urls": [],
+            "imagenes": [],
+            "extras": [
+              {
+                "nombre": "Guía Excel: Créditos y Amortización (Parte 2)",
+                "link": "archivos/nov/t4/s5/Guia_Excel_Creditos_Amortizacion_Parte2.pdf"
               }
             ]
           }
