@@ -351,6 +351,32 @@ const dataCursos = [
           }
         ],
         "urls": []
+      },
+      {
+        "id": 4,
+        "titulo": "Macros y VBA básico — Automatización inteligente",
+        "fecha": "28-11-2026",
+        "disponible": true,
+        "suspendida": false,
+        "motivo_suspension_img": "",
+        "presentacion": "archivos/Avanzado/s4/Sesion4_Avanzado2.pdf",
+        "guias": [
+          {
+            "nombre": "Indicaciones de guía 4",
+            "ruta": "archivos\\Avanzado\\s4\\Guia_Sesion4_AV2.pdf"
+          },
+          {
+            "nombre": "Archivos de pruebas",
+            "ruta": "archivos\\Avanzado\\s4\\DatosSesion4_AV2_COMPLETO.zip"
+          }
+        ],
+        "archivosExcel": [
+          {
+            "nombre": "Archivo Excel",
+            "ruta": "archivos/Avanzado/s4/Sesion4_AV2_ALUMNO.xlsx"
+          }
+        ],
+        "urls": []
       }
     ]
   }
