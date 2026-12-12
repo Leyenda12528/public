@@ -404,6 +404,10 @@ const dataCursos = [
           {
             "nombre": "Archivo Excel",
             "ruta": "archivos/Avanzado/s5/Sesion5_AV2_ALUMNO.xlsx"
+          },
+          {
+            "nombre": "Archivo Excel BI",
+            "ruta": "archivos/Avanzado/s5/Ventas_Practica.xlsx"
           }
         ],
         "urls": []
