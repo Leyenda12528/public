@@ -355,7 +355,7 @@ const dataCursos = [
       {
         "id": 4,
         "titulo": "Macros y VBA básico — Automatización inteligente",
-        "fecha": "28-11-2026",
+        "fecha": "05-12-2026",
         "disponible": true,
         "suspendida": false,
         "motivo_suspension_img": "",
@@ -374,6 +374,36 @@ const dataCursos = [
           {
             "nombre": "Archivo Excel",
             "ruta": "archivos/Avanzado/s4/Sesion4_AV2_ALUMNO.xlsx"
+          }
+        ],
+        "urls": []
+      },
+      {
+        "id": 5,
+        "titulo": "Dashboard Ejecutivo + Cierre del módulo",
+        "fecha": "12-12-2026",
+        "disponible": true,
+        "suspendida": false,
+        "motivo_suspension_img": "",
+        "presentacion": "archivos/Avanzado/s5/Sesion5_Avanzado2.pdf",
+        "guias": [
+          {
+            "nombre": "Indicaciones de guía 5",
+            "ruta": "archivos\\Avanzado\\s5\\Guia_Sesion5_AV2.pdf"
+          },
+          {
+            "nombre": "Indicaciones BI",
+            "ruta": "archivos\\Avanzado\\s5\\Guia_Participante_Power_BI.pdf"
+          },
+          {
+            "nombre": "Archivos de pruebas",
+            "ruta": "archivos\\Avanzado\\s5\\DatosSesion5_AV2_COMPLETO.rar"
+          }
+        ],
+        "archivosExcel": [
+          {
+            "nombre": "Archivo Excel",
+            "ruta": "archivos/Avanzado/s5/Sesion5_AV2_ALUMNO.xlsx"
           }
         ],
         "urls": []
